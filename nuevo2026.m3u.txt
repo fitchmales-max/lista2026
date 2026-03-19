@@ -1,0 +1,11 @@
+#EXTM3U
+# camps - 3 OPCIONES (Manual)
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTjqVf68WNR0g4OcTBaKnRXZCx6g0Vd1NOcflqcM1hrnfsrXCt1eroDp8&s=10" group-title="LaLiga",15:00 - Atlhetic Club Vs Barcelona
+http://38.52.200.181:6363/play/a0we/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/card_img/2030052872218439681/G_Y4y7YC?format=jpg&name=orig" group-title="LigaPro",16:30 - Barcelona vs Emelec
+http://38.52.200.181:6363/play/a0we/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQ_MSV3BVoRjcIW7FEd4-3_GlMf8_QmOR5HdyAU6-0w&s=10" group-title="LigaPro",16:30 - IDV vs Mushuc Runa
+https://bolaloca.my/player/2/86
